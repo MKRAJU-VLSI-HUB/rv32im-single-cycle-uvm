@@ -1,0 +1,18 @@
+# =============================================================================
+# Author         : Magupalli Kamaraju
+# File Name      : .gitignore
+# Description    : Keeps simulator build output out of the repository
+# Ports          : None
+# Testbench Name : tb_top
+# Simulator      : Questa
+# =============================================================================
+sim/xsim/build/
+work/
+transcript
+*.wlf
+*.vcd
+*.wdb
+*.jou
+*.pb
+xsim.dir/
+xsim.covdb/

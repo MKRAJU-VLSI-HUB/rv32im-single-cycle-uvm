@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<!--
+Author         : Magupalli Kamaraju
+File Name      : single_cycle_block.svg
+Description    : Block diagram of the single-cycle RV32IM core
+Ports          : None (figure)
+Testbench Name : tb_top
+Simulator      : Questa
+-->
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+  </defs>
+  <rect width="900" height="360" fill="#ffffff"/>
+  <text x="450" y="28" text-anchor="middle" font-size="17" font-weight="600" fill="#0f172a">Single-cycle RV32IM core</text>
+  <g stroke="#334155" stroke-width="1.5">
+    <rect x="30"  y="140" width="70"  height="60" rx="6" fill="#e0f2fe"/>
+    <rect x="140" y="130" width="110" height="80" rx="6" fill="#f1f5f9"/>
+    <rect x="290" y="70"  width="120" height="60" rx="6" fill="#ede9fe"/>
+    <rect x="290" y="160" width="120" height="70" rx="6" fill="#dcfce7"/>
+    <rect x="290" y="255" width="120" height="50" rx="6" fill="#fef3c7"/>
+    <rect x="450" y="150" width="130" height="90" rx="6" fill="#fee2e2"/>
+    <rect x="450" y="270" width="130" height="45" rx="6" fill="#f1f5f9"/>
+    <rect x="620" y="150" width="110" height="90" rx="6" fill="#fef3c7"/>
+    <rect x="770" y="150" width="100" height="90" rx="6" fill="#e0f2fe"/>
+  </g>
+  <g text-anchor="middle" fill="#0f172a">
+    <text x="65" y="168" font-weight="600">PC</text><text x="65" y="186" font-size="11">register</text>
+    <text x="195" y="160" font-weight="600">Instruction</text><text x="195" y="177" font-weight="600">memory</text><text x="195" y="196" font-size="11">(external)</text>
+    <text x="350" y="96" font-weight="600">Decoder</text><text x="350" y="114" font-size="11">control signals</text>
+    <text x="350" y="186" font-weight="600">Register file</text><text x="350" y="204" font-size="11">32 x 32, x0 = 0</text><text x="350" y="220" font-size="11">2R / 1W</text>
+    <text x="350" y="278" font-weight="600">Imm generator</text><text x="350" y="294" font-size="11">I S B U J</text>
+    <text x="515" y="180" font-weight="600">ALU</text><text x="515" y="198" font-size="11">RV32I + M ext</text><text x="515" y="214" font-size="11">MUL / DIV / REM</text>
+    <text x="515" y="290" font-weight="600">Branch unit</text><text x="515" y="306" font-size="11">next-PC select</text>
+    <text x="675" y="180" font-weight="600">LSU</text><text x="675" y="198" font-size="11">byte lanes,</text><text x="675" y="214" font-size="11">sign / zero ext</text>
+    <text x="820" y="180" font-weight="600">Data</text><text x="820" y="197" font-weight="600">memory</text><text x="820" y="215" font-size="11">(external)</text>
+  </g>
+  <g stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)">
+    <line x1="100" y1="170" x2="138" y2="170"/>
+    <path d="M250,150 L270,150 L270,100 L288,100"/>
+    <line x1="250" y1="190" x2="288" y2="190"/>
+    <path d="M250,200 L270,200 L270,280 L288,280"/>
+    <line x1="410" y1="195" x2="448" y2="195"/>
+    <path d="M410,280 L430,280 L430,225 L448,225"/>
+    <path d="M410,100 L515,100 L515,148"/>
+    <line x1="580" y1="195" x2="618" y2="195"/>
+    <line x1="730" y1="195" x2="768" y2="195"/>
+    <path d="M675,240 L675,335 L350,335 L350,307" stroke-dasharray="5 4"/>
+    <path d="M450,292 L120,292 L120,215 L80,215 L80,202"/>
+  </g>
+  <text x="520" y="350" text-anchor="middle" font-size="11" fill="#475569">write-back (ALU / load / PC+4) to rd</text>
+  <text x="250" y="286" font-size="11" fill="#475569" text-anchor="end">next PC</text>
+  <text x="450" y="58" text-anchor="middle" font-size="11" fill="#475569">fetch, decode, execute, memory and write-back in one clock; commit port reports every retired instruction</text>
+</svg>

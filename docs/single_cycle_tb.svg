@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<!--
+Author         : Magupalli Kamaraju
+File Name      : single_cycle_tb.svg
+Description    : UVM testbench architecture (single-cycle RV32IM)
+Ports          : None (figure)
+Testbench Name : tb_top
+Simulator      : Questa
+-->
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+  </defs>
+  <rect width="900" height="380" fill="#ffffff"/>
+  <text x="450" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#0f172a">UVM verification environment</text>
+  <rect x="20" y="42" width="860" height="230" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="6 4"/>
+  <text x="34" y="62" font-size="12" fill="#475569">rv_env</text>
+  <rect x="40" y="75" width="420" height="185" rx="8" fill="#eef2ff" stroke="#6366f1"/>
+  <text x="54" y="94" font-size="12" fill="#4338ca">rv_agent (active)</text>
+  <g stroke="#334155" stroke-width="1.4">
+    <rect x="60"  y="110" width="160" height="50" rx="6" fill="#fff"/>
+    <rect x="280" y="110" width="160" height="50" rx="6" fill="#fff"/>
+    <rect x="280" y="190" width="160" height="50" rx="6" fill="#fff"/>
+    <rect x="500" y="75"  width="170" height="80" rx="6" fill="#fff7ed"/>
+    <rect x="700" y="75"  width="160" height="80" rx="6" fill="#fef3c7"/>
+    <rect x="500" y="185" width="170" height="70" rx="6" fill="#ecfdf5"/>
+    <rect x="60"  y="190" width="160" height="50" rx="6" fill="#fff"/>
+    <rect x="200" y="300" width="230" height="60" rx="8" fill="#e0f2fe"/>
+    <rect x="500" y="300" width="230" height="60" rx="8" fill="#fee2e2"/>
+  </g>
+  <g text-anchor="middle" fill="#0f172a">
+    <text x="140" y="132" font-weight="600">sequences</text><text x="140" y="149" font-size="11">random + directed programs</text>
+    <text x="360" y="132" font-weight="600">sequencer</text><text x="360" y="149" font-size="11">rv_program_item</text>
+    <text x="360" y="212" font-weight="600">driver</text><text x="360" y="229" font-size="11">reset, load memories, run</text>
+    <text x="140" y="212" font-weight="600">monitor</text><text x="140" y="229" font-size="11">commit port, clocking block</text>
+    <text x="585" y="100" font-weight="600">scoreboard</text><text x="585" y="118" font-size="11">per-instruction compare</text><text x="585" y="134" font-size="11">+ final RF / memory check</text>
+    <text x="780" y="102" font-weight="600">golden ref model</text><text x="780" y="120" font-size="11">SystemVerilog ISS</text><text x="780" y="136" font-size="11">step() per retirement</text>
+    <text x="585" y="212" font-weight="600">coverage</text><text x="585" y="230" font-size="11">6 covergroups</text>
+    <text x="315" y="325" font-weight="600">rv_if + memories</text><text x="315" y="343" font-size="11">16 KB IMEM / DMEM models</text>
+    <text x="615" y="325" font-weight="600">DUT rv32im_core</text><text x="615" y="343" font-size="11">SVA checkers via bind</text>
+  </g>
+  <g stroke="#475569" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <line x1="220" y1="135" x2="278" y2="135"/>
+    <line x1="360" y1="160" x2="360" y2="188"/>
+    <line x1="360" y1="240" x2="330" y2="298"/>
+    <line x1="430" y1="330" x2="498" y2="330"/>
+    <path d="M200,330 L140,330 L140,242"/>
+    <path d="M140,190 L140,175 L480,175 L480,115 L498,115"/>
+    <path d="M480,175 L480,220 L498,220"/>
+    <line x1="670" y1="115" x2="698" y2="115"/>
+  </g>
+</svg>
