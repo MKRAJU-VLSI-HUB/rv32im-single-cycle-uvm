@@ -1,0 +1,95 @@
+# =============================================================================
+# Author         : Magupalli Kamaraju
+# File Name      : rv_operand_corner_test.log
+# Description    : Simulation log of UVM test rv_operand_corner_test (Vivado XSim 2024.2, seed 1)
+# Ports          : None (log)
+# Testbench Name : tb_top
+# Simulator      : Questa (log captured with Vivado XSim)
+# =============================================================================
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sun Nov 29 23:01:22 2026
+# Process ID         : 6940
+# Current directory  : C:/Users/RAJU/OneDrive/Desktop/rv32im-single-cycle-uvm/sim/xsim/build
+# Command line       : xsim.exe -log C:\Users\RAJU\OneDrive\Desktop\rv32im-single-cycle-uvm\sim\xsim\..\..\reports\logs\rv_operand_corner_test.log -mode tcl -source {xsim.dir/rv_sim/xsim_script.tcl}
+# Log file           : C:/Users/RAJU/OneDrive/Desktop/rv32im-single-cycle-uvm/sim/xsim/../../reports/logs/rv_operand_corner_test.log
+# Journal file       : C:/Users/RAJU/OneDrive/Desktop/rv32im-single-cycle-uvm/sim/xsim/build\xsim.jou
+# Running On         : LAPTOP-SBM6UN6L
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16831 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 18979 MB
+# Available Virtual  : 2303 MB
+#-----------------------------------------------------------
+source xsim.dir/rv_sim/xsim_script.tcl
+# xsim {rv_sim} -testplusarg UVM_TESTNAME=rv_operand_corner_test -autoloadwcfg -runall -sv_seed 1
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test rv_operand_corner_test...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 8965000: uvm_test_top.env.sb [SB]              operand_corners   891 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 8965000: uvm_test_top.env.agent.drv [DRV] finished operand_corners: 891 instructions, 0 known-answer checks (891 cycles)
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 8965000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_coverage.sv(272) @ 8965000: uvm_test_top.env.cov [COV] 
+---------------- Functional coverage ----------------
+  cg_instr   :  63.78 %
+  cg_branch  :  17.86 %
+  cg_operand : 100.00 %
+  cg_imm     :  51.14 %
+  cg_mem     :  12.50 %
+  cg_regs    :  40.89 %
+  TOTAL      :  47.69 %
+-----------------------------------------------------
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(132) @ 8965000: uvm_test_top.env.sb [SB] programs=1 commits checked=891 known-answer checks=0 mismatches=0
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_tests.sv(55) @ 8965000: uvm_test_top [RESULT] *** TEST PASSED *** rv_operand_corner_test
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 8965000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   10
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COV]     1
+[DRV]     1
+[NO_DPI_TSTNAME]     1
+[RESULT]     1
+[RNTST]     1
+[SB]     2
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+$finish called at time : 8965 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Nov 29 23:01:25 2026...

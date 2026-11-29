@@ -1,0 +1,193 @@
+# =============================================================================
+# Author         : Magupalli Kamaraju
+# File Name      : rv_regression_test.log
+# Description    : Simulation log of UVM test rv_regression_test (Vivado XSim 2024.2, seed 1)
+# Ports          : None (log)
+# Testbench Name : tb_top
+# Simulator      : Questa (log captured with Vivado XSim)
+# =============================================================================
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sun Nov 29 23:02:33 2026
+# Process ID         : 2580
+# Current directory  : C:/Users/RAJU/OneDrive/Desktop/rv32im-single-cycle-uvm/sim/xsim/build
+# Command line       : xsim.exe -log C:\Users\RAJU\OneDrive\Desktop\rv32im-single-cycle-uvm\sim\xsim\..\..\reports\logs\rv_regression_test.log -mode tcl -source {xsim.dir/rv_sim/xsim_script.tcl}
+# Log file           : C:/Users/RAJU/OneDrive/Desktop/rv32im-single-cycle-uvm/sim/xsim/../../reports/logs/rv_regression_test.log
+# Journal file       : C:/Users/RAJU/OneDrive/Desktop/rv32im-single-cycle-uvm/sim/xsim/build\xsim.jou
+# Running On         : LAPTOP-SBM6UN6L
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16831 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 18979 MB
+# Available Virtual  : 1972 MB
+#-----------------------------------------------------------
+source xsim.dir/rv_sim/xsim_script.tcl
+# xsim {rv_sim} -testplusarg UVM_TESTNAME=rv_regression_test -autoloadwcfg -runall -sv_seed 1
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test rv_regression_test...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 205000: uvm_test_top.env.sb [SB]                    x0_writes    15 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 205000: uvm_test_top.env.agent.drv [DRV] finished x0_writes: 16 instructions, 6 known-answer checks (15 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 505000: uvm_test_top.env.sb [SB]   signed_unsigned_boundaries    24 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 505000: uvm_test_top.env.agent.drv [DRV] finished signed_unsigned_boundaries: 26 instructions, 16 known-answer checks (24 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 895000: uvm_test_top.env.sb [SB]          overflow_and_muldiv    33 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 895000: uvm_test_top.env.agent.drv [DRV] finished overflow_and_muldiv: 33 instructions, 24 known-answer checks (33 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 1385000: uvm_test_top.env.sb [SB]       branch_taken_not_taken    43 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 1385000: uvm_test_top.env.agent.drv [DRV] finished branch_taken_not_taken: 39 instructions, 16 known-answer checks (43 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 1595000: uvm_test_top.env.sb [SB]                jump_and_link    15 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 1595000: uvm_test_top.env.agent.drv [DRV] finished jump_and_link: 22 instructions, 15 known-answer checks (15 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 2105000: uvm_test_top.env.sb [SB]         load_store_alignment    45 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 2105000: uvm_test_top.env.agent.drv [DRV] finished load_store_alignment: 45 instructions, 23 known-answer checks (45 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 2445000: uvm_test_top.env.sb [SB]     immediate_sign_extension    28 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 2445000: uvm_test_top.env.agent.drv [DRV] finished immediate_sign_extension: 28 instructions, 21 known-answer checks (28 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 11415000: uvm_test_top.env.sb [SB]              operand_corners   891 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 11415000: uvm_test_top.env.agent.drv [DRV] finished operand_corners: 891 instructions, 0 known-answer checks (891 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 11545000: uvm_test_top.env.sb [SB]           fence_ecall_ebreak     7 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 11545000: uvm_test_top.env.agent.drv [DRV] finished fence_ecall_ebreak: 7 instructions, 2 known-answer checks (7 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 13325000: uvm_test_top.env.sb [SB]                     random_0   172 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 13325000: uvm_test_top.env.agent.drv [DRV] finished random_0: 209 instructions, 0 known-answer checks (172 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 15145000: uvm_test_top.env.sb [SB]                     random_1   176 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 15145000: uvm_test_top.env.agent.drv [DRV] finished random_1: 213 instructions, 0 known-answer checks (176 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 16735000: uvm_test_top.env.sb [SB]                     random_2   153 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 16735000: uvm_test_top.env.agent.drv [DRV] finished random_2: 204 instructions, 0 known-answer checks (153 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 18705000: uvm_test_top.env.sb [SB]                     random_3   191 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 18705000: uvm_test_top.env.agent.drv [DRV] finished random_3: 209 instructions, 0 known-answer checks (191 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 20505000: uvm_test_top.env.sb [SB]                     random_4   174 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 20505000: uvm_test_top.env.agent.drv [DRV] finished random_4: 212 instructions, 0 known-answer checks (174 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 22365000: uvm_test_top.env.sb [SB]                     random_5   180 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 22365000: uvm_test_top.env.agent.drv [DRV] finished random_5: 205 instructions, 0 known-answer checks (180 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 24385000: uvm_test_top.env.sb [SB]                     random_6   196 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 24385000: uvm_test_top.env.agent.drv [DRV] finished random_6: 213 instructions, 0 known-answer checks (196 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 26225000: uvm_test_top.env.sb [SB]                     random_7   178 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 26225000: uvm_test_top.env.agent.drv [DRV] finished random_7: 203 instructions, 0 known-answer checks (178 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 28035000: uvm_test_top.env.sb [SB]                     random_8   175 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 28035000: uvm_test_top.env.agent.drv [DRV] finished random_8: 218 instructions, 0 known-answer checks (175 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 29775000: uvm_test_top.env.sb [SB]                     random_9   168 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 29775000: uvm_test_top.env.agent.drv [DRV] finished random_9: 199 instructions, 0 known-answer checks (168 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 31665000: uvm_test_top.env.sb [SB]                    random_10   183 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 31665000: uvm_test_top.env.agent.drv [DRV] finished random_10: 211 instructions, 0 known-answer checks (183 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 33475000: uvm_test_top.env.sb [SB]                    random_11   175 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 33475000: uvm_test_top.env.agent.drv [DRV] finished random_11: 204 instructions, 0 known-answer checks (175 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 35265000: uvm_test_top.env.sb [SB]                    random_12   173 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 35265000: uvm_test_top.env.agent.drv [DRV] finished random_12: 218 instructions, 0 known-answer checks (173 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 37225000: uvm_test_top.env.sb [SB]                    random_13   190 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 37225000: uvm_test_top.env.agent.drv [DRV] finished random_13: 206 instructions, 0 known-answer checks (190 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 39065000: uvm_test_top.env.sb [SB]                    random_14   178 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 39065000: uvm_test_top.env.agent.drv [DRV] finished random_14: 212 instructions, 0 known-answer checks (178 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 40955000: uvm_test_top.env.sb [SB]                    random_15   183 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 40955000: uvm_test_top.env.agent.drv [DRV] finished random_15: 216 instructions, 0 known-answer checks (183 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 42775000: uvm_test_top.env.sb [SB]                    random_16   176 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 42775000: uvm_test_top.env.agent.drv [DRV] finished random_16: 212 instructions, 0 known-answer checks (176 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 44665000: uvm_test_top.env.sb [SB]                    random_17   183 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 44665000: uvm_test_top.env.agent.drv [DRV] finished random_17: 214 instructions, 0 known-answer checks (183 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 46625000: uvm_test_top.env.sb [SB]                    random_18   190 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 46625000: uvm_test_top.env.agent.drv [DRV] finished random_18: 210 instructions, 0 known-answer checks (190 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 48545000: uvm_test_top.env.sb [SB]                    random_19   186 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 48545000: uvm_test_top.env.agent.drv [DRV] finished random_19: 209 instructions, 0 known-answer checks (186 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 50385000: uvm_test_top.env.sb [SB]                    random_20   178 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 50385000: uvm_test_top.env.agent.drv [DRV] finished random_20: 211 instructions, 0 known-answer checks (178 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 52295000: uvm_test_top.env.sb [SB]                    random_21   185 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 52295000: uvm_test_top.env.agent.drv [DRV] finished random_21: 214 instructions, 0 known-answer checks (185 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 54035000: uvm_test_top.env.sb [SB]                    random_22   168 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 54035000: uvm_test_top.env.agent.drv [DRV] finished random_22: 209 instructions, 0 known-answer checks (168 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 55655000: uvm_test_top.env.sb [SB]                    random_23   156 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 55655000: uvm_test_top.env.agent.drv [DRV] finished random_23: 205 instructions, 0 known-answer checks (156 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 57655000: uvm_test_top.env.sb [SB]                    random_24   194 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 57655000: uvm_test_top.env.agent.drv [DRV] finished random_24: 215 instructions, 0 known-answer checks (194 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 59655000: uvm_test_top.env.sb [SB]                    random_25   194 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 59655000: uvm_test_top.env.agent.drv [DRV] finished random_25: 210 instructions, 0 known-answer checks (194 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 61325000: uvm_test_top.env.sb [SB]                    random_26   161 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 61325000: uvm_test_top.env.agent.drv [DRV] finished random_26: 217 instructions, 0 known-answer checks (161 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 63285000: uvm_test_top.env.sb [SB]                    random_27   190 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 63285000: uvm_test_top.env.agent.drv [DRV] finished random_27: 211 instructions, 0 known-answer checks (190 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 65005000: uvm_test_top.env.sb [SB]                    random_28   166 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 65005000: uvm_test_top.env.agent.drv [DRV] finished random_28: 208 instructions, 0 known-answer checks (166 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 66785000: uvm_test_top.env.sb [SB]                    random_29   172 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 66785000: uvm_test_top.env.agent.drv [DRV] finished random_29: 209 instructions, 0 known-answer checks (172 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 68735000: uvm_test_top.env.sb [SB]                    random_30   189 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 68735000: uvm_test_top.env.agent.drv [DRV] finished random_30: 212 instructions, 0 known-answer checks (189 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 70545000: uvm_test_top.env.sb [SB]                    random_31   175 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 70545000: uvm_test_top.env.agent.drv [DRV] finished random_31: 201 instructions, 0 known-answer checks (175 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 72145000: uvm_test_top.env.sb [SB]                    random_32   154 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 72145000: uvm_test_top.env.agent.drv [DRV] finished random_32: 207 instructions, 0 known-answer checks (154 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 74025000: uvm_test_top.env.sb [SB]                    random_33   182 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 74025000: uvm_test_top.env.agent.drv [DRV] finished random_33: 211 instructions, 0 known-answer checks (182 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 75775000: uvm_test_top.env.sb [SB]                    random_34   169 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 75775000: uvm_test_top.env.agent.drv [DRV] finished random_34: 205 instructions, 0 known-answer checks (169 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 77555000: uvm_test_top.env.sb [SB]                    random_35   172 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 77555000: uvm_test_top.env.agent.drv [DRV] finished random_35: 206 instructions, 0 known-answer checks (172 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 79405000: uvm_test_top.env.sb [SB]                    random_36   179 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 79405000: uvm_test_top.env.agent.drv [DRV] finished random_36: 204 instructions, 0 known-answer checks (179 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 81155000: uvm_test_top.env.sb [SB]                    random_37   169 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 81155000: uvm_test_top.env.agent.drv [DRV] finished random_37: 205 instructions, 0 known-answer checks (169 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 83095000: uvm_test_top.env.sb [SB]                    random_38   188 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 83095000: uvm_test_top.env.agent.drv [DRV] finished random_38: 214 instructions, 0 known-answer checks (188 cycles)
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(126) @ 85055000: uvm_test_top.env.sb [SB]                    random_39   190 commits  final-state    MATCH
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_driver.sv(79) @ 85055000: uvm_test_top.env.agent.drv [DRV] finished random_39: 207 instructions, 0 known-answer checks (190 cycles)
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 85055000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_coverage.sv(272) @ 85055000: uvm_test_top.env.cov [COV] 
+---------------- Functional coverage ----------------
+  cg_instr   : 100.00 %
+  cg_branch  : 100.00 %
+  cg_operand : 100.00 %
+  cg_imm     : 100.00 %
+  cg_mem     : 100.00 %
+  cg_regs    : 100.00 %
+  TOTAL      : 100.00 %
+-----------------------------------------------------
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_scoreboard.sv(132) @ 85055000: uvm_test_top.env.sb [SB] programs=49 commits checked=8212 known-answer checks=123 mismatches=0
+UVM_INFO C:UsersRAJUOneDriveDesktoprv32im-single-cycle-uvmsimxsim....	b/rv_tests.sv(55) @ 85055000: uvm_test_top [RESULT] *** TEST PASSED *** rv_regression_test
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 85055000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  106
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COV]     1
+[DRV]    49
+[NO_DPI_TSTNAME]     1
+[RESULT]     1
+[RNTST]     1
+[SB]    50
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+$finish called at time : 85055 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:54 . Memory (MB): peak = 206.137 ; gain = 0.000
+exit
+INFO: xsimkernel Simulation Memory Usage: 79164 KB (Peak: 79164 KB), Simulation CPU Usage: 52249 ms
+INFO: [Common 17-206] Exiting xsim at Sun Nov 29 23:03:30 2026...
